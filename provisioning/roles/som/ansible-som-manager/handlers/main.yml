@@ -1,0 +1,12 @@
+---
+- name: restart som-manager
+  service:
+    name: som-manager
+    state: restarted
+    enabled: true
+
+- name: restart som-api
+  service:
+    name: som-api
+    state: restarted
+    enabled: true

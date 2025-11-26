@@ -1,0 +1,44 @@
+# REQUIRED VARIABLES
+# -------------------
+# (String) os: Target operating system
+
+- name: Get Som installation
+  include_role:
+    name: service_controller
+    tasks_from: get_installation_type
+
+- name: Populate services facts
+  service_facts:
+  when: os == 'linux'
+
+- name: Check the status of Som components (Manager - Linux)
+  set_fact:
+    check_result: 'true'
+    errors: "{{ errors }}{{ ansible_facts.services[item].name }} is not running.\n"
+  when: (os == 'linux' and 'server' in som_info.stdout and ansible_facts.services[item].state != 'running')
+  with_items:
+    - som-manager.service
+    - som-indexer.service
+    - filebeat.service
+
+- set_fact:
+    service: som-agent.service
+  when: (os == 'linux' and 'agent' in som_info.stdout)
+
+- name: Check the status of Som Agent (Linux)
+  set_fact:
+    check_result: 'true'
+    errors: "{{ errors }}{{ ansible_facts.services[service].name }} is not running.\n"
+  when: (os == 'linux' and 'agent' in som_info.stdout and ansible_facts.services[service].state != 'running')
+
+- name: Get the status of Som Agent (Windows)
+  ansible.windows.win_powershell:
+    script: Get-Service "SomSvc" | select Status
+  register: script_result
+  when: os == 'windows'
+
+- name: Check the status of Som Agent (Windows)
+  set_fact:
+    check_result: 'true'
+    errors: "{{ errors }}SomSvc is not running (Windows).\n"
+  when: (os == 'windows' and 'agent' in som_info.stdout and 'Running' != script_result.output[0].Status.String)

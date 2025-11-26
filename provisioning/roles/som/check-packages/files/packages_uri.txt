@@ -1,0 +1,6 @@
+yum/som-manager-VERSION-1.x86_64.rpm
+apt/pool/main/w/som-manager/som-manager_VERSION-1_amd64.deb
+yum/som-dashboard-VERSION-1.x86_64.rpm
+yum/som-indexer-VERSION-1.x86_64.rpm
+apt/pool/main/w/som-agent/som-agent_VERSION-1_amd64.deb
+yum/som-agent-VERSION-1.x86_64.rpm

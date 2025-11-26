@@ -1,0 +1,15 @@
+---
+
+- name: Debian/Ubuntu | Remove Som repository.
+  apt_repository:
+    repo: "{{ som_manager_config.repo.apt }}"
+    state: absent
+  changed_when: false
+  when: ansible_os_family == "Debian"
+
+- name: RedHat/CentOS/Fedora | Remove Som repository (and clean up left-over metadata)
+  yum_repository:
+    name: som_repo
+    state: absent
+  changed_when: false
+  when: ansible_os_family == "RedHat" or ansible_os_family == "Amazon"

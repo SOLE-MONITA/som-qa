@@ -1,0 +1,9 @@
+---
+- name: restart som-agent
+  service: name=som-agent state=restarted enabled=yes
+
+- name: Windows | Restart Som Agent
+  win_service: name=SomSvc start_mode=auto state=restarted
+
+- name: MacOS | Restart Som Agent
+  shell: "{{ macos_som_dir }}/bin/som-control restart"

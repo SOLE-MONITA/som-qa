@@ -1,0 +1,21 @@
+---
+som-master:
+  - regex: ".*Agent key generated for agent 'som-agent2'.*"
+    path: "/var/ossec/logs/ossec.log"
+    timeout: 90
+
+som-worker1:
+  - regex: ".*Agent key generated for 'som-agent2'.*"
+    path: "/var/ossec/logs/ossec.log"
+    timeout: 90
+
+som-agent2:
+  - regex: '.*Lost connection with manager. Setting lock.*'
+    path: '/var/ossec/logs/ossec.log'
+    timeout: 90
+  - regex: '.*Trying to connect to server \(\[som-worker1.*'
+    path: '/var/ossec/logs/ossec.log'
+    timeout: 90
+  - regex: '.*Connected to the server \(\[som-worker1.*'
+    path: '/var/ossec/logs/ossec.log'
+    timeout: 90

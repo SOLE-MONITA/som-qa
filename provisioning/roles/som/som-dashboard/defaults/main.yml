@@ -1,0 +1,32 @@
+---
+
+# Custom package installation
+som_custom_packages_installation_indexer_enabled: false
+som_custom_packages_installation_indexer_deb_url: ""
+som_custom_packages_installation_indexer_rpm_url: ""
+
+# Dashboard configuration
+indexer_http_port: 9200
+indexer_api_protocol: https
+dashboard_conf_path: /etc/som-dashboard/
+dashboard_node_name: node-1
+dashboard_server_host: "0.0.0.0"
+dashboard_server_port: "443"
+dashboard_server_name: "dashboard"
+indexer_cluster_nodes:
+  - 127.0.0.1
+
+# API credentials
+som_api_credentials:
+  - id: "default"
+    url: "https://localhost"
+    port: 55000
+    username: "som"
+    password: "som"
+
+# Dashboard Security
+dashboard_security: true
+indexer_admin_password: changeme
+dashboard_user: kibanaserver
+dashboard_password: changeme
+local_certs_path: "{{ playbook_dir }}/indexer/certificates"

@@ -1,0 +1,54 @@
+---
+- hosts: localhost
+  tasks:
+  - docker_container:
+      name: "{{item}}"
+      state: absent
+      force_kill: yes
+    with_items:
+      - "som-master"
+      - "som-worker1"
+      - "som-worker2"
+      - "som-agent1"
+      - "som-agent2"
+      - "som-agent3"
+      - "som-agent4"
+      - "som-agent5"
+      - "som-agent6"
+      - "som-agent7"
+      - "som-agent8"
+      - "som-agent9"
+      - "som-agent10"
+      - "som-agent11"
+      - "som-agent12"
+      - "som-agent13"
+      - "som-agent14"
+      - "som-agent15"
+      - "som-agent16"
+      - "som-agent17"
+      - "som-agent18"
+      - "som-agent19"
+      - "som-agent20"
+      - "som-agent21"
+      - "som-agent22"
+      - "som-agent23"
+      - "som-agent24"
+      - "som-agent25"
+      - "som-agent26"
+      - "som-agent27"
+      - "som-agent28"
+      - "som-agent29"
+      - "som-agent30"
+      - "som-agent31"
+      - "som-agent32"
+      - "som-agent33"
+      - "som-agent34"
+      - "som-agent35"
+      - "som-agent36"
+      - "som-agent37"
+      - "som-agent38"
+      - "som-agent39"
+      - "som-agent40"
+
+
+

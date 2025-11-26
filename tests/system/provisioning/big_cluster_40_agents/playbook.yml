@@ -1,0 +1,127 @@
+---
+- name: Create our container (Master)
+  hosts: localhost
+  vars_files:
+    - ./vars/configurations.yml
+  tasks:
+    - name: Create a network
+      docker_network:
+        name: "{{ docker_network }}"
+    - docker_container:
+        name: "{{ master_hostname }}"
+        image: "{{ image }}"
+        hostname: "{{ master_hostname }}"
+        networks:
+          - name: "{{ docker_network }}"
+
+- name: Create our container (Worker1)
+  hosts: localhost
+  vars_files:
+    - ./vars/configurations.yml
+  tasks:
+    - docker_container:
+        name: "{{ worker1_hostname }}"
+        image: "{{ image }}"
+        hostname: "{{ worker1_hostname }}"
+        networks:
+          - name: "{{ docker_network }}"
+
+- name: Create our container (Worker2)
+  hosts: localhost
+  vars_files:
+    - ./vars/configurations.yml
+  tasks:
+    - docker_container:
+        name: "{{ worker2_hostname }}"
+        image: "{{ image }}"
+        hostname: "{{ worker2_hostname }}"
+        networks:
+          - name: "{{ docker_network }}"
+
+- name: Create our agents containers (1-40)
+  hosts: localhost
+  vars_files:
+    - ./vars/configurations.yml
+  tasks:
+    - docker_container:
+        name: "{{ item.name }}"
+        image: "{{ image }}"
+        hostname: "{{ item.name }}"
+        networks:
+          - name: "{{ docker_network }}"
+      with_items:
+        - { name: "som-agent1"}
+        - { name: "som-agent2"}
+        - { name: "som-agent3"}
+        - { name: "som-agent4"}
+        - { name: "som-agent5"}
+        - { name: "som-agent6"}
+        - { name: "som-agent7"}
+        - { name: "som-agent8"}
+        - { name: "som-agent9"}
+        - { name: "som-agent10"}
+        - { name: "som-agent11"}
+        - { name: "som-agent12"}
+        - { name: "som-agent13"}
+        - { name: "som-agent14"}
+        - { name: "som-agent15"}
+        - { name: "som-agent16"}
+        - { name: "som-agent17"}
+        - { name: "som-agent18"}
+        - { name: "som-agent19"}
+        - { name: "som-agent20"}
+        - { name: "som-agent21"}
+        - { name: "som-agent22"}
+        - { name: "som-agent23"}
+        - { name: "som-agent24"}
+        - { name: "som-agent25"}
+        - { name: "som-agent26"}
+        - { name: "som-agent27"}
+        - { name: "som-agent28"}
+        - { name: "som-agent29"}
+        - { name: "som-agent30"}
+        - { name: "som-agent31"}
+        - { name: "som-agent32"}
+        - { name: "som-agent33"}
+        - { name: "som-agent34"}
+        - { name: "som-agent35"}
+        - { name: "som-agent36"}
+        - { name: "som-agent37"}
+        - { name: "som-agent38"}
+        - { name: "som-agent39"}
+        - { name: "som-agent40"}
+
+
+- name: Som Master
+  hosts: som-master
+  vars:
+    master_hostname: "som-master"
+  vars_files:
+    - ./vars/configurations.yml
+  roles:
+    - name: "roles/master-role"
+
+- name: Som Worker1
+  hosts: som-worker1
+  vars:
+    worker_name: som-worker1
+  vars_files:
+    - ./vars/configurations.yml
+  roles:
+    - name: "roles/worker-role"
+
+- name: Som Worker2
+  hosts: som-worker2
+  vars:
+    worker_name: som-worker2
+  vars_files:
+    - ./vars/configurations.yml
+  roles:
+    - name: "roles/worker-role"
+
+- name: Som Agents
+  hosts: agents
+  vars:
+    manager_hostname: som-master
+  roles:
+    - name: "roles/agent-role"

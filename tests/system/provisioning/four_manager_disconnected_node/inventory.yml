@@ -1,0 +1,58 @@
+all:
+  hosts:
+    som-master:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker3:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+managers:
+  hosts:
+    som-master:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker3:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+master:
+  hosts:
+    som-master:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+workers:
+  hosts:
+    som-worker1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker3:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+agents:
+  hosts:
+    som-agent1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent2:
+      ansible_connection: docker
+      ansible_python_interpreter: python

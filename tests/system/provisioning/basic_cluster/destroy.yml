@@ -1,0 +1,27 @@
+---
+- hosts: localhost
+  tasks:
+  - docker_container:
+      name: som-master
+      state: absent
+      force_kill: yes
+  - docker_container:
+      name: som-worker1
+      state: absent
+      force_kill: yes
+  - docker_container:
+      name: som-worker2
+      state: absent
+      force_kill: yes
+  - docker_container:
+      name: som-agent1
+      state: absent
+      force_kill: yes
+  - docker_container:
+      name: som-agent2
+      state: absent
+      force_kill: yes
+  - docker_container:
+      name: som-agent3
+      state: absent
+      force_kill: yes

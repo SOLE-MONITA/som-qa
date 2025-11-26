@@ -1,0 +1,157 @@
+all:
+  hosts:
+    som-master:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+managers:
+  hosts:
+    som-master:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+master:
+  hosts:
+    som-master:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+workers:
+  hosts:
+    som-worker1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-worker2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+agents:
+  hosts:
+    som-agent1:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent2:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent3:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent4:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent5:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent6:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent7:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent8:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent9:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent10:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent11:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent12:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent13:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent14:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent15:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent16:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent17:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent18:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent19:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent20:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent21:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent22:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent23:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent24:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent25:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent26:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent27:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent28:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent29:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent30:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent31:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent32:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent33:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent34:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent35:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent36:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent37:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent38:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent39:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent40:
+      ansible_connection: docker
+      ansible_python_interpreter: python

@@ -1,0 +1,9 @@
+som-master:
+  access:
+    max_login_attempts: 9999
+som-worker1:
+  access:
+    max_login_attempts: 9999
+som-worker2:
+  access:
+    max_login_attempts: 9999

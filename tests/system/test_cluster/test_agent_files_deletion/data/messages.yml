@@ -1,0 +1,16 @@
+---
+som-worker2:
+  - regex: '.*Worker som-worker2.*Integrity sync.*Finished in.*'
+    path: "/var/ossec/logs/cluster.log"
+    timeout: 60
+  - regex: '.*Worker som-worker2.*Integrity sync.*Starting.*'
+    path: "/var/ossec/logs/cluster.log"
+    timeout: 60
+  - regex: '.*Worker som-worker2.*Integrity sync.*Finished in.*'
+    path: "/var/ossec/logs/cluster.log"
+    timeout: 60
+
+som-master:
+  - regex: '.*Worker som-worker2.*Integrity check.*Finished in.*'
+    path: "/var/ossec/logs/cluster.log"
+    timeout: 60

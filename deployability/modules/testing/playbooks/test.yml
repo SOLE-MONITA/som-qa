@@ -1,0 +1,12 @@
+# Copyright (C) 2015, Som Inc.
+# Created by Som, Inc. <info@som.com>.
+# This program is a free software; you can redistribute it and/or modify it under the terms of GPLv2
+
+- hosts: localhost
+  become: true
+  become_user: "{{ current_user }}"
+  tasks:
+    - name: Test {{ test }} for {{ component }}
+      command: "python3 -m pytest modules/testing/tests/test_{{component}}/test_{{ test }}.py  -v --som_version={{ som_version }} --som_revision={{ som_revision }}  --component={{ component }} --dependencies='{{ dependencies }}' --targets='{{ targets }}' --live={{ live }} -s"
+      args:
+        chdir: "{{ local_host_path }}"

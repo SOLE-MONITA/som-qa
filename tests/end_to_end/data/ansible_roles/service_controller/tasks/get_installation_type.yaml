@@ -1,0 +1,15 @@
+# REQUIRED VARIABLES
+# -------------------
+# (String) os: Target operating system
+
+- name: Get installation type (Linux)
+  become: true
+  shell: /var/ossec/bin/som-control info
+  register: som_info
+  when: os == 'linux'
+
+- name: Get installation type (Windows)
+  set_fact:
+    som_info:
+      stdout: agent
+  when: os == 'windows'

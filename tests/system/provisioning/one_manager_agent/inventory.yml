@@ -1,0 +1,8 @@
+all:
+  hosts:
+    som-manager:
+      ansible_connection: docker
+      ansible_python_interpreter: python
+    som-agent1:
+      ansible_connection: docker
+      ansible_python_interpreter: python

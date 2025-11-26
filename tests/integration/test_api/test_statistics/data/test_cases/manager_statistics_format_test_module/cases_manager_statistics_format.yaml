@@ -1,0 +1,20 @@
+- name: remoted_endpoint
+  description: remoted statistics endpoint
+  configuration_parameters:
+    ENDPOINT: som-remoted
+  metadata:
+    endpoint: som-remoted
+
+- name: analysisd_endpoint
+  description: analysisd statistics endpoint
+  configuration_parameters:
+    ENDPOINT: som-analysisd
+  metadata:
+    endpoint: som-analysisd
+
+- name: som-db_endpoint
+  description: som-db statistics endpoint
+  configuration_parameters:
+    ENDPOINT: som-db
+  metadata:
+    endpoint: som-db

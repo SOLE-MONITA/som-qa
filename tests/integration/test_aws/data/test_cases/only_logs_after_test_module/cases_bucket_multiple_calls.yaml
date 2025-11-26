@@ -1,0 +1,98 @@
+- name: cloudtrail_only_logs_after_multiple_calls
+  description: CloudTrail only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: cloudtrail
+    bucket_name: som-cloudtrail-integration-tests
+
+- name: vpc_only_logs_after_multiple_calls
+  description: VPC only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: vpcflow
+    bucket_name: som-vpcflow-integration-tests
+
+- name: config_only_logs_after_multiple_calls
+  description: Config only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: config
+    bucket_name: som-config-integration-tests
+
+- name: alb_only_logs_after_multiple_calls
+  description: ALB only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: alb
+    bucket_name: som-alb-integration-tests
+
+- name: clb_only_logs_after_multiple_calls
+  description: CLB only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: clb
+    bucket_name: som-clb-integration-tests
+
+- name: nlb_only_logs_after_multiple_calls
+  description: NLB only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: nlb
+    bucket_name: som-nlb-integration-tests
+
+- name: kms_only_logs_after_multiple_calls
+  description: KMS only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: custom
+    bucket_name: som-kms-integration-tests
+
+- name: macie_only_logs_after_multiple_calls
+  description: Macie only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: custom
+    bucket_name: som-macie-integration-tests
+
+- name: trusted_advisor_only_logs_after_multiple_calls
+  description: Trusted Advisor only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: custom
+    bucket_name: som-trusted-advisor-integration-tests
+
+- name: guardduty_only_logs_after_multiple_calls
+  description: GuardDuty only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: guardduty
+    bucket_name: som-guardduty-integration-tests
+
+- name: native_guardduty_only_logs_after_multiple_calls
+  description: Native GuardDuty only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: guardduty
+    bucket_name: som-native-guardduty-integration-tests
+
+- name: waf_only_logs_after_multiple_calls
+  description: WAF only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: waf
+    bucket_name: som-waf-integration-tests
+
+- name: server_access_only_logs_after_multiple_calls
+  description: Server Access only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: server_access
+    bucket_name: som-server-access-integration-tests
+
+- name: cisco_umbrella_only_logs_after_multiple_calls
+  description: Umbrella only_logs_after multiple calls configurations
+  configuration_parameters:
+  metadata:
+    bucket_type: cisco_umbrella
+    bucket_name: som-umbrella-integration-tests
+    path: dnslogs

@@ -1,0 +1,12 @@
+---
+- hosts: localhost
+  tasks:
+  - docker_container:
+      name: som-manager
+      state: absent
+      force_kill: yes
+  - docker_container:
+      name: "som-agent{{item}}"
+      state: absent
+      force_kill: yes
+    with_sequence: count=3
